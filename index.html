@@ -1,0 +1,282 @@
+
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Undangan Pernikahan - Rina &amp; Budi</title>
+  <style>
+    :root {
+      --bg-utama: #f7f4ef;
+      --bg-sampul: #e9dfd3;
+      --teks: #2d2a26;
+      --aksen: #8c6d46;
+      --kartu: #ffffff;
+    }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--bg-utama);
+      color: var(--teks);
+      text-align: center;
+    }
+    .sampul {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 24px;
+      background: var(--bg-sampul);
+      box-sizing: border-box;
+    }
+    .foto-profil {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 999px;
+      border: 4px solid #ffffff;
+      margin-bottom: 16px;
+      background: #d8cfc4;
+    }
+    .kartu {
+      max-width: 480px;
+      margin: 32px auto;
+      background: var(--kartu);
+      padding: 28px;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+    }
+    .foto-acara {
+      width: 100%;
+      max-height: 240px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 16px;
+    }
+    .tombol {
+      display: inline-block;
+      margin-top: 16px;
+      padding: 12px 22px;
+      background: var(--aksen);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 999px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="sampul" id="sampul">
+    <img
+      class="foto-profil"
+      src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=600&q=80"
+      alt="Foto mempelai"
+    />
+    <p>UNDANGAN PERNIKAHAN</p>
+    <h1>Rina &amp; Budi</h1>
+    <p>Kepada Yth: Tamu Undangan</p>
+    <a class="tombol" href="#detail">Buka Undangan</a>
+  </section>
+
+  <main class="kartu" id="detail">
+    <img
+      class="foto-acara"
+      src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80"
+      alt="Suasana acara"
+    />
+    <h2>Akad &amp; Resepsi</h2>
+    <p>Sabtu, 15 Mei 2027</p>
+    <p>Pukul 09.00 WIB – selesai</p>
+    <p>Gedung Serbaguna Melati, Pemalang</p>
+    <a class="tombol" href="https://maps.google.com" target="_blank" rel="noopener">
+      Lihat Peta Lokasi
+    </a>
+  </main>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Undangan Pernikahan - Rina &amp; Budi</title>
+  <style>
+    :root {
+      --bg-utama: #f7f4ef;
+      --bg-sampul: #e9dfd3;
+      --teks: #2d2a26;
+      --aksen: #8c6d46;
+      --kartu: #ffffff;
+    }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--bg-utama);
+      color: var(--teks);
+      text-align: center;
+    }
+    .sampul {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 24px;
+      background: var(--bg-sampul);
+      box-sizing: border-box;
+    }
+    .foto-profil {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 999px;
+      border: 4px solid #ffffff;
+      margin-bottom: 16px;
+      background: #d8cfc4;
+    }
+    .kartu {
+      max-width: 480px;
+      margin: 24px auto;
+      background: var(--kartu);
+      padding: 24px;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+      box-sizing: border-box;
+    }
+    .foto-acara {
+      width: 100%;
+      max-height: 220px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 16px;
+    }
+    .hitung-mundur {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin: 16px 0;
+    }
+    .kotak-waktu {
+      background: var(--bg-utama);
+      padding: 10px 6px;
+      border-radius: 10px;
+    }
+    .kotak-waktu strong {
+      display: block;
+      font-size: 20px;
+    }
+    .tombol {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 11px 20px;
+      background: var(--aksen);
+      color: #fff;
+      text-decoration: none;
+      border: none;
+      border-radius: 999px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .rek-box {
+      background: var(--bg-utama);
+      padding: 14px;
+      border-radius: 12px;
+      margin-top: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="sampul" id="sampul">
+    <img
+      class="foto-profil"
+      src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=600&q=80"
+      alt="Foto mempelai"
+    />
+    <p>UNDANGAN PERNIKAHAN</p>
+    <h1>Rina &amp; Budi</h1>
+    <p id="sapaan-tamu">Kepada Yth: Tamu Undangan</p>
+    <a class="tombol" href="#detail">Buka Undangan</a>
+  </section>
+
+  <main class="kartu" id="detail">
+    <img
+      class="foto-acara"
+      src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80"
+      alt="Suasana acara"
+    />
+    <h2>Akad &amp; Resepsi</h2>
+    <p>Sabtu, 15 Mei 2027 • Pukul 09.00 WIB – selesai</p>
+    <p>Gedung Serbaguna Melati, Pemalang</p>
+
+    <div class="hitung-mundur" aria-label="Hitung mundur">
+      <div class="kotak-waktu"><strong id="hari">00</strong><span>Hari</span></div>
+      <div class="kotak-waktu"><strong id="jam">00</strong><span>Jam</span></div>
+      <div class="kotak-waktu"><strong id="menit">00</strong><span>Menit</span></div>
+      <div class="kotak-waktu"><strong id="detik">00</strong><span>Detik</span></div>
+    </div>
+
+    <a class="tombol" href="https://maps.google.com" target="_blank" rel="noopener">
+      Lihat Peta Lokasi
+    </a>
+
+    <div class="rek-box">
+      <p><strong>Amplop Digital (BCA)</strong></p>
+      <p id="no-rek">1234567890</p>
+      <p>a.n. Rina Kusuma</p>
+      <button class="tombol" type="button" onclick="salinRekening()">Salin Rekening</button>
+      <p id="status-salin" style="font-size: 13px; margin-top: 8px;"></p>
+    </div>
+  </main>
+
+  <script>
+    // 1. Nama tamu dari URL (?to=Nama+Tamu)
+    const params = new URLSearchParams(window.location.search);
+    const tamu = params.get("to");
+    if (tamu && tamu.trim()) {
+      document.getElementById("sapaan-tamu").textContent = "Kepada Yth: " + tamu.trim();
+    }
+
+    // 2. Hitung mundur
+    const TARGET_WAKTU = new Date("2027-05-15T09:00:00+07:00").getTime();
+    function updateCountdown() {
+      const selisih = TARGET_WAKTU - Date.now();
+      const sisa = selisih > 0 ? selisih : 0;
+
+      const hari = Math.floor(sisa / (1000 * 60 * 60 * 24));
+      const jam = Math.floor((sisa / (1000 * 60 * 60)) % 24);
+      const menit = Math.floor((sisa / (1000 * 60)) % 60);
+      const detik = Math.floor((sisa / 1000) % 60);
+
+      document.getElementById("hari").textContent = String(hari).padStart(2, "0");
+      document.getElementById("jam").textContent = String(jam).padStart(2, "0");
+      document.getElementById("menit").textContent = String(menit).padStart(2, "0");
+      document.getElementById("detik").textContent = String(detik).padStart(2, "0");
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // 3. Salin rekening
+    function salinRekening() {
+      const rek = document.getElementById("no-rek").textContent.trim();
+      const status = document.getElementById("status-salin");
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(rek).then(() => {
+          status.textContent = "Nomor rekening berhasil disalin.";
+        }).catch(() => {
+          status.textContent = "Salin manual: " + rek;
+        });
+      } else {
+        status.textContent = "Salin manual: " + rek;
+      }
+    }
+  </script>
+</body>
+</html>
+
